@@ -1,0 +1,6 @@
+{
+  "name": "OmniSynth AI",
+  "description": "Enterprise-grade AI aggregation workspace. Synthesizes responses from major model classes, allows unlimited file uploads, and provides local system developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
